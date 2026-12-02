@@ -166,10 +166,7 @@ $$
 
 #### Inline Mode
 
-$
-\text{Let} \ \Omega = \omega \ \omega \
-\text{where} \ \omega = \lambda x . x \ x
-$
+$\text{Let} \ \Omega = \omega \ \omega \ \text{where} \ \omega = \lambda x . x \ x$
 
 <math display="inline">
     <mtext>Let</mtext>
@@ -204,9 +201,7 @@ $
 
 #### Abbreviated
 
-$
-(\lambda x . x \ x) \ (\lambda x . x \ x)
-$
+$(\lambda x . x \ x) \ (\lambda x . x \ x)$
 
 <math display="inline">
     <mrow>
@@ -251,7 +246,7 @@ $$
 <math display="block">
     <mtable>
         <mtr>
-            <mtd style="text-align: start;">
+            <mtd>
                 <mrow>
                     <munder>
                         <mo>lim</mo>
@@ -276,7 +271,7 @@ $$
             </mtd>
         </mtr>
         <mtr>
-            <mtd style="text-align: start;">
+            <mtd>
                 <mrow>
                     <munder>
                         <mo>lim</mo>
@@ -410,7 +405,7 @@ $$
 $$
 \begin{align*}
 Yf & \equiv f(Yf) \\
-\text{where} \ Y & = \lambda f . (\lambda x . f (x \ x)) \ (\lambda x . f (x \ x))
+ \text{where} \ Y & = \lambda f . (\lambda x . f (x \ x)) \ (\lambda x . f (x \ x))
 \end{align*}
 $$
 
@@ -490,15 +485,17 @@ $$
 <math display="block">
     <mtable>
         <mtr>
-            <mtd style="text-align:start;">
-                <mrow>
-                    <mi>n</mi>
-                    <mo>!</mo>
-                </mrow>
+            <mtd>
+                <mi>n</mi>
+                <mo>!</mo>
+            </mtd>
+            <mtd>
                 <mo>=</mo>
+            </mtd>
+            <mtd>
+                <mi>n</mi>
+                <mo>×</mo>
                 <mrow>
-                    <mi>n</mi>
-                    <mo>×</mo>
                     <mo>(</mo>
                     <mi>n</mi>
                     <mo>-</mo>
@@ -512,14 +509,16 @@ $$
             </mtd>
         </mtr>
         <mtr>
-            <mtd style="text-align; start;">
-                <mrow>
-                    <mi>n</mi>
-                    <mo>!</mo>
-                </mrow>
+            <mtd>
+                <mi>n</mi>
+                <mo>!</mo>
+            </mtd>
+            <mtd>
                 <mo>=</mo>
+            </mtd>
+            <mtd>
+                <mi>f</mi>
                 <mrow>
-                    <mi>f</mi>
                     <mo>(</mo>
                     <mi>n</mi>
                     <mo>,</mo>
@@ -533,12 +532,12 @@ $$
             </mtd>
         </mtr>
         <mtr>
-            <mtd style="text-align; start;">
+            <mtd>
                 <mtext>where</mtext>
                 <mspace width="0.5em" />
                 <mrow>
+                    <mi>f</mi>
                     <mrow>
-                        <mi>f</mi>
                         <mo>(</mo>
                         <mi>x</mi>
                         <mo>,</mo>
@@ -546,14 +545,18 @@ $$
                         <mi>a</mi>
                         <mo>)</mo>
                     </mrow>
+                </mtd>
+                <mtd>
                     <mo>=</mo>
+                </mtd>
+                <mtd>
                     <mo>{</mo>
                     <mtable>
                         <mtr>
-                            <mtd style="text-align:start;">
+                            <mtd>
                                 <mi>a</mi>
                             </mtd>
-                            <mtd style="text-align:start;">
+                            <mtd>
                                 <mtext>if</mtext>
                                 <mspace width="0.5em" />
                                 <mrow>
@@ -564,7 +567,7 @@ $$
                             </mtd>
                         </mtr>
                         <mtr>
-                            <mtd style="text-align:start;">
+                            <mtd>
                                 <mi>f</mi>
                                 <mo>(</mo>
                                     <mrow>
@@ -581,7 +584,7 @@ $$
                                     </mrow>
                                 <mo>)</mo>
                             </mtd>
-                            <mtd style="text-align:start;">
+                            <mtd>
                                 <mtext>otherwise</mtext>
                             </mtd>
                         </mtr>
