@@ -15,6 +15,7 @@
     "dependencies": {
         "@highlightjs/vue-plugin": "^2.1.0",
         "@mdi/js": "^7.4.47",
+        "mathlive": "^0.111.4",
         "mermaid": "^12.2.0",
         "qr": "^0.6.0",
         "vue": "^3.5.40",
