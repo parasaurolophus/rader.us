@@ -116,12 +116,12 @@
             <p>
                 A formula of a language is <i>undecidable</i> if it cannot be
                 assigned a value according to the rules of the given language,
-                despite being well-formed. A language <i>incomplete</i> if its
-                grammar is such that it can be used to construct any undecidable
-                formulas. The liar paradox demonstrates that natural languages
-                like ancient Greek and modern English are incomplete. Kurt Gödel
-                proved that all formal languages with certain properties
-                (exactly the properties that make them useful for
+                despite being well-formed. A language is <i>incomplete</i> if
+                its grammar is such that it can be used to construct any
+                undecidable formulas. The liar paradox demonstrates that natural
+                languages like ancient Greek and modern English are incomplete.
+                Kurt Gödel proved that all formal languages with certain
+                properties (exactly the properties that make them useful for
                 general-purpose mathematical, scientific and engineering
                 applications) are also incomplete because they can be used to
                 form self-referential expressions analogous to "This sentence is
@@ -131,26 +131,25 @@
         </details>
 
         <p>
-            Formal languages of the kind used by mathematicions and computer
-            programmers can also construct self-referencing expressions and so
-            are susceptible to the same kind of semantic failure as the liar
-            paradox. Consider Alonzo Church's <router-link :to="{
-                name: 'liar'
-            }">λ-Calculus</router-link>. It gave rise to the very idea of a
-            programming language before digital computers had been invented, in
-            the same way (and as part of the same line of mathematical inquiry)
-            as Alan Turing's <i>a-machines</i> gave rise to the idea of such
-            digitally programmable devices. (Church was Turing's thesis advisor.
-            They subsequently collaborated in the field of <router-link :to="{
-                name: 'computability'
-            }">Computability Theory</router-link>. Between
-            them, they laid the mathematical foundation on which the Information
-            Age was built.) Haskell Curry showed that, despite its essential
-            utility not only in helping resolve the original abstract questions
+            Like natural languages, formal languages of the kind used by
+            mathematicions and computer programmers can also construct
+            self-referencing expressions and so are susceptible to the same kind
+            of semantic failure as the liar paradox. Consider Alonzo Church's
+            <router-link :to="{ name: 'lambda' }">λ-Calculus</router-link>. It
+            gave rise to the very idea of a programming language before digital
+            computers had been invented, in the same way (and as part of the
+            same line of mathematical inquiry) as Alan Turing's
+            <i>a-machines</i> gave rise to the idea of such digitally
+            programmable devices. (Church was Turing's thesis advisor. They
+            subsequently collaborated in the field of <router-link :to="{ name:
+            'computability' }">Computability Theory</router-link>. Between them,
+            they laid the mathematical foundation on which the Information Age
+            was built.) Haskell Curry showed that, despite its essential utility
+            not only in helping resolve the original abstract questions
             regarding the nature of computable numbers for which Church had
             created it, the λ-Calculus is logically incomplete precisely because
             it can be used to construct self-referential <i>fixed-point
-                combinators</i> such as <i>Y</i>:
+            combinators</i> such as <i>Y</i>:
         </p>
 
         <math display="block">

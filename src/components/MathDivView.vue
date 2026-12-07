@@ -22,7 +22,6 @@ function updateLatex() {
 
     const child = new MathDivElement()
 
-    console.log(child.mode)
     child.innerText = latex.value ?? defaultLatex
     mathspan.value.appendChild(child)
 }
