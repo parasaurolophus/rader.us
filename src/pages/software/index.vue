@@ -46,10 +46,10 @@ const examples = [
         repository: 'https://github.com/parasaurolophus/plug-in-favicon',
     },
     {
-        url: 'https://raw.githubusercontent.com/parasaurolophus/scheme/refs/heads/main/engines.rkt',
-        summary: 'Engines from continuations (Scheme)',
+        url: 'https://raw.githubusercontent.com/parasaurolophus/scheme-examples/refs/heads/main/tasks.scm',
+        summary: 'Cooperative multitasking using first-class continuations (Scheme)',
         language: 'scheme',
-        repository: 'https://github.com/parasaurolophus/scheme',
+        repository: 'https://github.com/parasaurolophus/scheme-examples',
     },
     {
         url: 'https://raw.githubusercontent.com/parasaurolophus/go/refs/heads/main/utilities/process_batch.go',
